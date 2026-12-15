@@ -27,6 +27,7 @@ or run the scripts one by one (all from this folder):
 | Result in the paper | Script | Time |
 |---|---|---|
 | Table 1, spectra of W_j and Pauli null dimensions, N_f = 2 and 3 (exact integer arithmetic, sympy) | `python3 exact.py 2`, `python3 exact.py 3` | seconds / several minutes |
+| Sec. 3.2 (exact check of annihilation spectrum): the annihilation term has spectrum {0, 2N_f+2}, the swap {1, −3}, and max W = 2N_f+3 lives on {A = 2N_f+2} ∩ {swap = 1}, for N_f = 1, 2, 3 | `python3 annspec_exact.py 1 2 3` | ~20 s |
 | Table 1, number of bound levels and λ_min per flavor channel | `python3 run3c.py` | ~20 s |
 | Table 1, column "Scale" (factor on the exchange potential needed to bind) | `python3 scale.py` | ~25 s |
 | Fig. 1, schematic of the two terms of the exchange (Sec. 4.1) | `python3 fig_mech.py fig_mech.pdf` | ~2 s |
@@ -56,6 +57,7 @@ or run the scripts one by one (all from this folder):
 |---|---|
 | `su.py` | Builds, for N_f flavors, the exchange matrices W_j (j = 1, 2, 3) of Eq. (25) of the two-flavor paper (quark swap + qq̄ annihilation with flavor trace), the flavor generators and the Gram matrix at coincident points (Pauli null space → projector Q). |
 | `bs.py` | Lattice Green functions G00, G01, G11, G12 of the even-parity sector and a Birman–Schwinger count of the negative eigenvalues of H = H0 − V. |
+| `annspec_exact.py` | Self-contained exact (integer-rank) check of the spectra of the swap and annihilation terms (Sec. 3.2). |
 | `run3c.py` | Splits the space into flavor irreps (highest-weight slices) and counts bound levels per channel. |
 | `exact.py` | Independent rebuild (counts whole multiplets, i.e. the slice numbers of Table 1 times the irrep dimension) in an integer basis; eigenvalue multiplicities and Pauli null dimensions from exact ranks (sympy `DomainMatrix`, flint backend). |
 | `broken3.py` | Coupled-channel kernel with κ_s = r κ: flavor weights on every hop, meson kinetic term and self-energy −(3/2)κ_f1 κ_f2, thresholds and the flavor-dependent contact term derived from App. C of the two-flavor paper. |

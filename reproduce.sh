@@ -12,6 +12,7 @@ python3 fig_frust.py out/fig_frust.pdf
 python3 fig_gscan.py out/fig_gscan.pdf
 python3 fig_beyond.py out/fig_beyond.pdf
 python3 fig_broken.py out/fig_broken.pdf
+echo "== annspec_exact.py"; python3 annspec_exact.py 1 2 3 | tee out/annspec_exact.txt
 for n in 2 3; do
   echo "== exact.py $n"; python3 exact.py "$n" | tee "out/exact$n.txt"
 done
