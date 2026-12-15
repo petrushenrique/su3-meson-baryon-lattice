@@ -40,6 +40,7 @@ or run the scripts one by one (all from this folder):
 | Fig. 3, lowest BS eigenvalue vs annihilation strength g, and critical g_c per channel (writes `gscan.json`) | `python3 gscan.py` | ~10 min |
 | Fig. 3 (reads `gscan.json`) | `python3 fig_gscan.py fig_gscan.pdf` | ~2 s |
 | Table 2, bound levels at the SU(3)_f point: energies, degeneracy, total spin, s-wave weight | `python3 spin2.py` | a few min |
+| Sec. 3.5 / Table 2 (spin ordering via Wbar): largest eigenvalue of W̄ per channel and total spin, with its swap/annihilation split | `python3 spinW.py` | ~1 min |
 | Sec. 3, odd-parity sector: needs W ≥ 14.3, max is 9, no bound states | `python3 odd.py` | ~15 s |
 | Check: full 7-site support = even + odd sectors | `python3 fullcheck.py` | ~15 s |
 | Sec. 4.4, critical scales (exchange only, contact only, whole kernel) and self-consistent Ω(λ) | `python3 stab1.py` | a few min |
@@ -64,6 +65,7 @@ or run the scripts one by one (all from this folder):
 | `crit3.py` | Critical SU(3)_f breaking per sector (N, Δ, Λ, Σ, Ξ, Ω, Θ⁺). |
 | `spin2.py` | Total spin and s-wave content of the bound levels. |
 | `beyond_exotic.py` | The kernel of `beyond.py` applied to the exotic channels (Sec. 3.4, Proposition 1). |
+| `spinW.py` | Explains the spin ordering of Table 2 through W̄ = (W_1+W_2+W_3)/3 restricted to each total spin (Sec. 3.5). |
 | `stab1.py`, `beyond.py`, `gam.py` | Stability of the bound states beyond the ladder (Sec. 4.4). `beyond.py` rebuilds the exchange operator of each lattice path from the products of Γ matrices and validates it against W_j before use. |
 | `frust.py`, `frust2.py`, `frust_exact.py`, `fig_frust.py` | Directional frustration (Sec. 4.2, Fig. 2). |
 | `fig_mech.py` | Fig. 1, schematic of the two terms of W_j (Sec. 4.1). |

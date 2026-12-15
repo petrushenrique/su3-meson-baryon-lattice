@@ -1,0 +1,11 @@
+== channel 1 dim 8
+  S=0.5 dim=4 max Wbar=3.6667 max P W1 P=3.6667  on top: swap=1.000 ann=2.667
+  S=1.5 dim=4 max Wbar=3.6667 max P W1 P=6.3333  on top: swap=1.000 ann=2.667
+== channel 8 dim 40
+  S=0.5 dim=14 max Wbar=3.4031 max P W1 P=3.4031  on top: swap=0.963 ann=2.440
+  S=1.5 dim=20 max Wbar=4.1144 max P W1 P=6.8839  on top: swap=0.972 ann=3.142
+  S=2.5 dim=6 max Wbar=4.3333 max P W1 P=7.0000  on top: swap=1.000 ann=3.333
+== channel 10 dim 40
+  S=0.5 dim=8 max Wbar=2.8764 max P W1 P=2.8764  on top: swap=0.980 ann=1.896
+  S=1.5 dim=20 max Wbar=4.2358 max P W1 P=7.2389  on top: swap=0.974 ann=3.262
+  S=2.5 dim=12 max Wbar=1.8685 max P W1 P=3.8439  on top: swap=0.109 ann=1.759

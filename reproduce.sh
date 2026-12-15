@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")"
 mkdir -p out
-for s in run2 run3c scale run3d run3e odd fullcheck spin2 frust frust2 stab1 gam nf1 crit3 beyond beyond_exotic gscan frust_exact; do
+for s in run2 run3c scale run3d run3e odd fullcheck spin2 spinW frust frust2 stab1 gam nf1 crit3 beyond beyond_exotic gscan frust_exact; do
   echo "== $s.py"; python3 -W ignore "$s.py" | tee "out/$s.txt"
 done
 python3 fig_mech.py out/fig_mech.pdf
