@@ -1,0 +1,3 @@
+C2=-0.000 n=8: scale(all)=0.9654689341783523, scale(exchange only)=0.9591419046744701, scale(contact only)=0.7574846968054771, lambda_selfconsistent=-0.0014706114307045937, lambda_OmegaAtThreshold=-0.0014643901959061623
+C2=3.000 n=40: scale(all)=0.8887874355539679, scale(exchange only)=0.8692371995188295, scale(contact only)=4.6566128730773926e-08, lambda_selfconsistent=-0.014752285555005074, lambda_OmegaAtThreshold=-0.014577722176909447
+C2=6.000 n=40: scale(all)=0.9021763547323642, scale(exchange only)=0.8848046328872441, scale(contact only)=0.1625141128897667, lambda_selfconsistent=-0.011336659081280231, lambda_OmegaAtThreshold=-0.0112168462947011

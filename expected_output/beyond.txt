@@ -1,0 +1,22 @@
+validation: range-1 W_j reproduced exactly
+parity/hermiticity checks passed
+channel 1
+  ladder (check): (6, -0.00146) scale 0.9591
+  kappa 0.1 {'+k3': (6, -0.00102), '+k4 exch': (6, -0.00191), 'full': (6, -0.0014), 'full c4=-3': (6, -0.00165), 'full c4=+3': (6, -0.00116), 'scale full': 0.9594}
+  kappa 0.2 {'+k3': (6, -0.0005), '+k4 exch': (6, -0.00356), 'full': (6, -0.00198), 'full c4=-3': (6, -0.00321), 'full c4=+3': (6, -0.00106), 'scale full': 0.9502}
+  kappa 0.3 {'+k3': (6, -9e-05), '+k4 exch': (6, -0.00728), 'full': (6, -0.00348), 'full c4=-3': (6, -0.00681), 'full c4=+3': (6, -0.00133), 'scale full': 0.9315}
+channel 8
+  ladder (check): (10, -0.01458) scale 0.8692
+  kappa 0.1 {'+k3': (10, -0.01316), '+k4 exch': (10, -0.01573), 'full': (10, -0.01427), 'full c4=-3': (10, -0.01497), 'full c4=+3': (10, -0.01359), 'scale full': 0.8686}
+  kappa 0.2 {'+k3': (10, -0.01123), '+k4 exch': (12, -0.01942), 'full': (10, -0.01565), 'full c4=-3': (12, -0.01849), 'full c4=+3': (10, -0.01311), 'scale full': 0.8591}
+  kappa 0.3 {'+k3': (10, -0.00883), '+k4 exch': (12, -0.02625), 'full': (12, -0.0189), 'full c4=-3': (12, -0.02515), 'full c4=+3': (10, -0.01375), 'scale full': 0.8407}
+channel 10 or 10bar (same Casimir; the unbound one is 10bar)
+  ladder (check): (0, None) scale None
+  kappa 0.1 {'+k3': (0, None), '+k4 exch': (0, None), 'full': (0, None), 'full c4=-3': (0, None), 'full c4=+3': (0, None), 'scale full': None}
+  kappa 0.2 {'+k3': (0, None), '+k4 exch': (0, None), 'full': (0, None), 'full c4=-3': (0, None), 'full c4=+3': (0, None), 'scale full': None}
+  kappa 0.3 {'+k3': (0, None), '+k4 exch': (0, None), 'full': (0, None), 'full c4=-3': (0, None), 'full c4=+3': (0, None), 'scale full': None}
+channel 10 or 10bar (same Casimir; the unbound one is 10bar)
+  ladder (check): (4, -0.01122) scale 0.8848
+  kappa 0.1 {'+k3': (4, -0.00997), '+k4 exch': (4, -0.01204), 'full': (4, -0.01076), 'full c4=-3': (4, -0.01138), 'full c4=+3': (4, -0.01015), 'scale full': 0.8856}
+  kappa 0.2 {'+k3': (4, -0.0083), '+k4 exch': (4, -0.01466), 'full': (4, -0.01138), 'full c4=-3': (4, -0.01389), 'full c4=+3': (4, -0.00917), 'scale full': 0.8799}
+  kappa 0.3 {'+k3': (4, -0.00623), '+k4 exch': (4, -0.01955), 'full': (4, -0.01315), 'full c4=-3': (4, -0.01867), 'full c4=+3': (4, -0.00877), 'scale full': 0.8677}

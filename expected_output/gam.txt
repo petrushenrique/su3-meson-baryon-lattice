@@ -1,0 +1,53 @@
+sign 1 out UL in UL consts [ 1.+0.j -1.+0.j  1.+0.j]
+sign 1 out UL in LU consts [-1.+0.j  1.-0.j -1.+0.j]
+sign 1 out UL in ULT consts [1.+0.j 1.-0.j 1.+0.j]
+sign 1 out UL in LUT consts [-1.+0.j -1.+0.j -1.+0.j]
+sign 1 out LU in UL consts [-1.+0.j  1.+0.j -1.+0.j]
+sign 1 out LU in LU consts [ 1.-0.j -1.+0.j  1.-0.j]
+sign 1 out LU in ULT consts [-1.+0.j -1.+0.j -1.+0.j]
+sign 1 out LU in LUT consts [1.-0.j 1.+0.j 1.-0.j]
+sign 1 out ULT in UL consts [1.+0.j 1.+0.j 1.+0.j]
+sign 1 out ULT in LU consts [-1.+0.j -1.+0.j -1.+0.j]
+sign 1 out ULT in ULT consts [ 1.+0.j -1.+0.j  1.+0.j]
+sign 1 out ULT in LUT consts [-1.+0.j  1.+0.j -1.+0.j]
+sign 1 out LUT in UL consts [-1.+0.j -1.+0.j -1.+0.j]
+sign 1 out LUT in LU consts [1.-0.j 1.-0.j 1.-0.j]
+sign 1 out LUT in ULT consts [-1.+0.j  1.-0.j -1.+0.j]
+sign 1 out LUT in LUT consts [ 1.-0.j -1.+0.j  1.-0.j]
+sign -1 out UL in UL consts [ 1.-0.j -1.+0.j  1.-0.j]
+sign -1 out UL in LU consts [-1.+0.j  1.+0.j -1.+0.j]
+sign -1 out UL in ULT consts [1.-0.j 1.+0.j 1.-0.j]
+sign -1 out UL in LUT consts [-1.+0.j -1.+0.j -1.+0.j]
+sign -1 out LU in UL consts [-1.+0.j  1.-0.j -1.+0.j]
+sign -1 out LU in LU consts [ 1.+0.j -1.+0.j  1.+0.j]
+sign -1 out LU in ULT consts [-1.+0.j -1.+0.j -1.+0.j]
+sign -1 out LU in LUT consts [1.+0.j 1.-0.j 1.+0.j]
+sign -1 out ULT in UL consts [1.-0.j 1.-0.j 1.-0.j]
+sign -1 out ULT in LU consts [-1.+0.j -1.+0.j -1.+0.j]
+sign -1 out ULT in ULT consts [ 1.-0.j -1.+0.j  1.-0.j]
+sign -1 out ULT in LUT consts [-1.+0.j  1.-0.j -1.+0.j]
+sign -1 out LUT in UL consts [-1.+0.j -1.+0.j -1.+0.j]
+sign -1 out LUT in LU consts [1.+0.j 1.+0.j 1.+0.j]
+sign -1 out LUT in ULT consts [-1.+0.j  1.+0.j -1.+0.j]
+sign -1 out LUT in LUT consts [ 1.+0.j -1.+0.j  1.+0.j]
+--- bent paths
+(1, 'UL', 'ULT') same as first: True hermitian: True
+(1, 'UL', 'LUT') same as first: True hermitian: True
+(1, 'LU', 'ULT') same as first: True hermitian: True
+(1, 'LU', 'LUT') same as first: True hermitian: True
+(1, 'ULT', 'UL') same as first: False hermitian: True
+(1, 'ULT', 'LU') same as first: False hermitian: True
+(1, 'LUT', 'UL') same as first: False hermitian: True
+(1, 'LUT', 'LU') same as first: False hermitian: True
+(-1, 'UL', 'ULT') same as first: True hermitian: True
+(-1, 'UL', 'LUT') same as first: True hermitian: True
+(-1, 'LU', 'ULT') same as first: True hermitian: True
+(-1, 'LU', 'LUT') same as first: True hermitian: True
+(-1, 'ULT', 'UL') same as first: False hermitian: True
+(-1, 'ULT', 'LU') same as first: False hermitian: True
+(-1, 'LUT', 'UL') same as first: False hermitian: True
+(-1, 'LUT', 'LU') same as first: False hermitian: True
+[[0.+0.j 0.+0.j 0.+0.j 0.+0.j]
+ [0.+0.j 4.+0.j 0.-4.j 0.+0.j]
+ [0.+0.j 0.+4.j 4.+0.j 0.+0.j]
+ [0.+0.j 0.+0.j 0.+0.j 0.+0.j]]

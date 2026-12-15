@@ -1,4 +1,4 @@
-"""Table 2 (tab:exact), last column: factor by which the whole exchange potential W_j must be multiplied
+"""Table 1 (tab:exact), last column: factor by which the whole exchange potential W_j must be multiplied
 for a bound state to appear (contact term kept at threshold, Omega/4 = 3/4). Below 1: bound already."""
 import numpy as np
 from run3c import sectors

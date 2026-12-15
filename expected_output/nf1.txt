@@ -1,0 +1,6 @@
+W 1 {np.float64(-3.0): np.int64(6), np.float64(-0.0): np.int64(4), np.float64(2.0): np.int64(4), np.float64(5.0): np.int64(2)}
+W 2 {np.float64(-3.0): np.int64(6), np.float64(-0.0): np.int64(4), np.float64(2.0): np.int64(4), np.float64(5.0): np.int64(2)}
+W 3 {np.float64(-3.0): np.int64(6), np.float64(0.0): np.int64(4), np.float64(2.0): np.int64(4), np.float64(5.0): np.int64(2)}
+Pauli null 10 of 16
+bound states: 0
+scale to bind 1.42

@@ -1,10 +1,10 @@
 """Broken SU(3)_f: kappa_s = r*kappa (Sec. 4 of the paper). Units: lambda (H eigenvalue), eps = |lambda| kappa^2/2.
 Kernel (leading order):
  - every hop of flavor f carries kappa_f: W entries x w(f1) w(f2) (swap: the two psibar flavors; annihilation: in- and out-pair flavors)
- - meson kinetic term ~ kappa_f1 kappa_f2 -> H0 scaled by w(f1)w(f2) per channel; baryon O(kappa^3) terms neglected (as in Paper 0)
+ - meson kinetic term ~ kappa_f1 kappa_f2 -> H0 scaled by w(f1)w(f2) per channel; baryon O(kappa^3) terms neglected (as in the two-flavor paper, IJMPA 26 (2011) 71)
  - meson O(kappa^2) self-energy -(3/2) kappa_f1 kappa_f2
  - thresholds: Delta_c = (2/kappa^2) n_s(c) ln(1/r) + 3(1 - w1 w2), shifted so that the sector minimum is 0
- - contact term derived from App. C of Paper 0 with kappa_f on the five temporal bonds:
+ - contact term derived from App. C of the two-flavor paper with kappa_f on the five temporal bonds:
    (Q/4)[(2/kappa^2)(1 - e^{-dM_mu}) + 3 w_ref e^{-dM_mu}] per flavor multiset mu (reduces to (3/4)Q at r = 1)
 """
 import sys
