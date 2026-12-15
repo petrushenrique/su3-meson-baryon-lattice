@@ -1,0 +1,14 @@
+validation: range-1 W_j reproduced exactly
+parity/hermiticity checks passed
+channel 10bar dim 8
+  ladder: levels 0 scale 4.8096
+  kappa 0.1 {'full c4=-3 levels': 0, 'full c4=0 levels': 0, 'full c4=3 levels': 0, 'scale full': 4.805}
+  kappa 0.3 {'full c4=-3 levels': 0, 'full c4=0 levels': 0, 'full c4=3 levels': 0, 'scale full': 4.7154}
+channel 27 dim 24
+  ladder: levels 0 scale 4.8096
+  kappa 0.1 {'full c4=-3 levels': 0, 'full c4=0 levels': 0, 'full c4=3 levels': 0, 'scale full': 4.7919}
+  kappa 0.3 {'full c4=-3 levels': 0, 'full c4=0 levels': 0, 'full c4=3 levels': 0, 'scale full': 4.6047}
+channel 35 dim 16
+  ladder: levels 0 scale 4.8096
+  kappa 0.1 {'full c4=-3 levels': 0, 'full c4=0 levels': 0, 'full c4=3 levels': 0, 'scale full': 4.8447}
+  kappa 0.3 {'full c4=-3 levels': 0, 'full c4=0 levels': 0, 'full c4=3 levels': 0, 'scale full': 5.0765}

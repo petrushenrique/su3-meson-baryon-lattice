@@ -19,7 +19,7 @@ pip install -r requirements.txt
 ## Reproduce everything
 
 ```bash
-./reproduce.sh        # ~1 h; output goes to out/, compare with expected_output/
+./reproduce.sh        # ~1.5 h; output goes to out/, compare with expected_output/
 ```
 
 or run the scripts one by one (all from this folder):
@@ -44,6 +44,7 @@ or run the scripts one by one (all from this folder):
 | Sec. 4.4, critical scales (exchange only, contact only, whole kernel) and self-consistent Ω(λ) | `python3 stab1.py` | a few min |
 | Sec. 4.4, rule for the Dirac blocks of a multi-hop path (checked on the one-hop W_j) | `python3 gam.py` | ~1 s |
 | Table 3, beyond the ladder: baryon O(κ³) recoil and mass, O(κ⁴) range-two and diagonal exchange, meson O(κ⁴) mass c_4 | `python3 beyond.py` | ~10 min |
+| Sec. 3.4 (exotic channels beyond ladder): Proposition 1, the channels 10bar, 27 and 35 stay unbound with the same corrections as Table 3 | `python3 beyond_exotic.py` | ~20 min |
 | Fig. 4 (plots the Table 3 data, written into the script) | `python3 fig_beyond.py fig_beyond.pdf` | ~2 s |
 | Table 4 and Sec. 4.5, N_f = 1 (W_j spectrum, Pauli null space, scale 1.42); N_f = 2, 3 rows come from `run3c.py`/`scale.py` | `python3 nf1.py` | ~2 s |
 | Fig. 5 and Table 5 (App. D), broken SU(3)_f: levels at r = 1, Δ_crit and δ_crit for κ = 0.1, 0.2, 0.3; decoupled channels | `python3 crit3.py` | several min |
@@ -60,6 +61,7 @@ or run the scripts one by one (all from this folder):
 | `broken3.py` | Coupled-channel kernel with κ_s = r κ: flavor weights on every hop, meson kinetic term and self-energy −(3/2)κ_f1 κ_f2, thresholds and the flavor-dependent contact term derived from App. C of the two-flavor paper. |
 | `crit3.py` | Critical SU(3)_f breaking per sector (N, Δ, Λ, Σ, Ξ, Ω, Θ⁺). |
 | `spin2.py` | Total spin and s-wave content of the bound levels. |
+| `beyond_exotic.py` | The kernel of `beyond.py` applied to the exotic channels (Sec. 3.4, Proposition 1). |
 | `stab1.py`, `beyond.py`, `gam.py` | Stability of the bound states beyond the ladder (Sec. 4.4). `beyond.py` rebuilds the exchange operator of each lattice path from the products of Γ matrices and validates it against W_j before use. |
 | `frust.py`, `frust2.py`, `frust_exact.py`, `fig_frust.py` | Directional frustration (Sec. 4.2, Fig. 2). |
 | `fig_mech.py` | Fig. 1, schematic of the two terms of W_j (Sec. 4.1). |
