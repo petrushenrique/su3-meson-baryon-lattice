@@ -1,0 +1,10 @@
+Nf1 mu_max 5.0 Wbar_max 2.9367 s_c 1.6604 mu_eff 3.4989 s_c(unfrustrated) 1.1619 -> 5.0
+Nf2 C2=0.75 T3=0.5 mu_max 7.0 Wbar_max 3.6667 s_c 1.24 mu_eff 4.6852 s_c(unfrustrated) 0.8299 -> 7.0
+Nf2 C2=3.75 T3=1.5 mu_max 7.0 Wbar_max 3.5826 s_c 1.2632 mu_eff 4.5991 s_c(unfrustrated) 0.8299 -> 7.0
+Nf2 C2=8.75 T3=2.5 no annihilation
+Nf3 C2=-0.0 T3=-0.0 mu_max 9.0 Wbar_max 3.6667 s_c 1.0893 mu_eff 5.3332 s_c(unfrustrated) 0.6455 -> 9.0
+Nf3 C2=3.0 T3=0.5 mu_max 9.0 Wbar_max 4.3333 s_c 0.9999 mu_eff 5.8104 s_c(unfrustrated) 0.6455 -> 9.0
+Nf3 C2=6.0 T3=-0.0 no annihilation
+Nf3 C2=6.0 T3=1.5 mu_max 9.0 Wbar_max 4.2358 s_c 1.0159 mu_eff 5.7189 s_c(unfrustrated) 0.6455 -> 9.0
+Nf3 C2=8.0 T3=1.0 no annihilation
+Nf3 C2=12.0 T3=2.0 no annihilation

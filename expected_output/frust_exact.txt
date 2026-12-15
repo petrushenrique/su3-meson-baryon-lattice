@@ -1,0 +1,6 @@
+N_f=2 I=1/2: multiplicity of Wbar eigenvalue 11/3 = 12
+N_f=2 I=1/2: multiplicity of Wbar eigenvalue 12/3 = 0
+N_f=3 1: multiplicity of Wbar eigenvalue 11/3 = 6
+N_f=3 1: multiplicity of Wbar eigenvalue 12/3 = 0
+N_f=3 8: multiplicity of Wbar eigenvalue 13/3 = 48
+N_f=3 8: multiplicity of Wbar eigenvalue 14/3 = 0
