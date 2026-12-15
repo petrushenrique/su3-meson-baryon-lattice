@@ -31,6 +31,7 @@ or run the scripts one by one (all from this folder):
 | Table 1, number of bound levels and λ_min per flavor channel | `python3 run3c.py` | ~20 s |
 | Table 1, column "Scale" (factor on the exchange potential needed to bind) | `python3 scale.py` | ~25 s |
 | Fig. 1, schematic of the two terms of the exchange (Sec. 4.1) | `python3 fig_mech.py fig_mech.pdf` | ~2 s |
+| App. B, symbolic checks of the contact term: permanent identity, signs of the coincident and temporal-distance-one pieces, O(κ²) expansion and Eq. (V0) with its r = 1 limit 3Q/4 | `python3 appB_check.py` | ~3 s |
 | Two-flavor check (N_f = 2): no bound states; bound states if W_1 = W_2 = W_3; Q = 1 test of Sec. 4.3(b) | `python3 run2.py` | ~2 s |
 | Sec. 4.3(a)–(b): annihilation term scaled by 2/3, exchange only, contact with Q = 1 | `python3 run3d.py`, `python3 run3e.py` | ~15 s each |
 | Fig. 2 and Sec. 4.2, directional frustration: spectra of W̄ = (W_1+W_2+W_3)/3 and overlaps of the top eigenspaces of W_j | `python3 frust.py` | a few min |
@@ -66,6 +67,7 @@ or run the scripts one by one (all from this folder):
 | `spin2.py` | Total spin and s-wave content of the bound levels. |
 | `beyond_exotic.py` | The kernel of `beyond.py` applied to the exotic channels (Sec. 3.4, Proposition 1). |
 | `spinW.py` | Explains the spin ordering of Table 2 through W̄ = (W_1+W_2+W_3)/3 restricted to each total spin (Sec. 3.5). |
+| `appB_check.py` | Symbolic (sympy) checks of the contact potential of App. B. |
 | `stab1.py`, `beyond.py`, `gam.py` | Stability of the bound states beyond the ladder (Sec. 4.4). `beyond.py` rebuilds the exchange operator of each lattice path from the products of Γ matrices and validates it against W_j before use. |
 | `frust.py`, `frust2.py`, `frust_exact.py`, `fig_frust.py` | Directional frustration (Sec. 4.2, Fig. 2). |
 | `fig_mech.py` | Fig. 1, schematic of the two terms of W_j (Sec. 4.1). |
