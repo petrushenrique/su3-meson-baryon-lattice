@@ -1,0 +1,7 @@
+n=2: eig T [(np.float64(-144.0), 3), (np.float64(0.0), 5)]  eig D0(0) [(np.float64(-0.0), 5), (np.float64(1.33333333), 3)]  T/D0 [np.float64(-107.99999999999999)]  T proportional: True
+n=4: eig T [(np.float64(-144.0), 45), (np.float64(-0.0), 35)]  eig D0(0) [(np.float64(-0.0), 35), (np.float64(1.33333333), 45)]  T/D0 [np.float64(-107.99999999999997)]  T proportional: True
+n=6: eig T [(np.float64(-144.0), 210), (np.float64(-0.0), 126)]  eig D0(0) [(np.float64(-0.0), 126), (np.float64(1.33333333), 210)]  T/D0 [np.float64(-108.0)]  T proportional: True
+--- T = C, entrywise ---
+n=2: T == C entrywise: True
+n=4: T == C entrywise: True
+n=6: T == C entrywise: True
