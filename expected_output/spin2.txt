@@ -1,0 +1,9 @@
+check [S,W1+W2+W3] 3.552713678800501e-15  [S2,Gram] 2.2737367544323206e-13
+check [S,W1] (should be nonzero) 4.000000000000002
+== singlet (hw slice dim 8), 6 bound levels incl. degeneracy
+  lambda=-0.00147 (eps=0.00074 kappa^2)  degeneracy=6  spin content {'1/2': np.float64(0.333), '3/2': np.float64(0.667), '5/2': np.float64(0.0), 's-wave': np.float64(0.99)}
+== octet (hw slice dim 40), 10 bound levels incl. degeneracy
+  lambda=-0.01475 (eps=0.00738 kappa^2)  degeneracy=6  spin content {'1/2': np.float64(0.005), '3/2': np.float64(0.01), '5/2': np.float64(0.984), 's-wave': np.float64(0.974)}
+  lambda=-0.00869 (eps=0.00435 kappa^2)  degeneracy=4  spin content {'1/2': np.float64(0.007), '3/2': np.float64(0.99), '5/2': np.float64(0.003), 's-wave': np.float64(0.979)}
+== decuplet (hw slice dim 40), 4 bound levels incl. degeneracy
+  lambda=-0.01134 (eps=0.00567 kappa^2)  degeneracy=4  spin content {'1/2': np.float64(0.008), '3/2': np.float64(0.991), '5/2': np.float64(0.0), 's-wave': np.float64(0.977)}

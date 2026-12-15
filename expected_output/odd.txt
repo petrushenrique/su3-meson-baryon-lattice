@@ -1,0 +1,10 @@
+G_odd(e_i,e_i)= 0.20984169531629443  critical uniform W (odd) = 14.296491435975579
+Nf=2 C2=0.75 hwT3=0.5: max W_j=7.000 -> max BS eigenvalue 0.490 (needs 1) -> odd bound states: 0
+Nf=2 C2=3.75 hwT3=1.5: max W_j=7.000 -> max BS eigenvalue 0.490 (needs 1) -> odd bound states: 0
+Nf=2 C2=8.75 hwT3=2.5: max W_j=1.000 -> max BS eigenvalue 0.070 (needs 1) -> odd bound states: 0
+Nf=3 C2=-0.0 hwT3=-0.0: max W_j=9.000 -> max BS eigenvalue 0.630 (needs 1) -> odd bound states: 0
+Nf=3 C2=3.0 hwT3=0.5: max W_j=9.000 -> max BS eigenvalue 0.630 (needs 1) -> odd bound states: 0
+Nf=3 C2=6.0 hwT3=-0.0: max W_j=1.000 -> max BS eigenvalue 0.070 (needs 1) -> odd bound states: 0
+Nf=3 C2=6.0 hwT3=1.5: max W_j=9.000 -> max BS eigenvalue 0.630 (needs 1) -> odd bound states: 0
+Nf=3 C2=8.0 hwT3=1.0: max W_j=1.000 -> max BS eigenvalue 0.070 (needs 1) -> odd bound states: 0
+Nf=3 C2=12.0 hwT3=2.0: max W_j=1.000 -> max BS eigenvalue 0.070 (needs 1) -> odd bound states: 0

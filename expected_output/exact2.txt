@@ -1,0 +1,6 @@
+dim 320 W1 sym? (in unnormalized basis need not be)
+I=1/2: dim=64  W1 eigen(mult)={7: 12, 4: 4, 1: 32, 0: 4, -3: 12} sum=64  Pauli-null=16
+I=3/2: dim=160  W1 eigen(mult)={7: 8, 4: 16, 1: 72, 0: 16, -3: 48} sum=160  Pauli-null=64
+I=5/2: dim=96  W1 eigen(mult)={1: 36, -3: 60} sum=96  Pauli-null=60
+W2 {9: 0, 7: 20, 6: 0, 4: 20, 1: 140, 0: 20, -3: 120}
+W3 {9: 0, 7: 20, 6: 0, 4: 20, 1: 140, 0: 20, -3: 120}

@@ -1,0 +1,3 @@
+-0.0 -0.0 ann threshold scale 0.952 -> r=(ks/k)^2 needed ~ 0.85
+3.0 0.5 ann threshold scale 0.846 -> r=(ks/k)^2 needed ~ 0.54
+6.0 1.5 ann threshold scale 0.865 -> r=(ks/k)^2 needed ~ 0.59

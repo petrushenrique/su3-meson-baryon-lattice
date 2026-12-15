@@ -1,0 +1,9 @@
+Nf=2 C2=0.75 hwT3=0.5 copies=32 maxW=7.00 max(avgW)=3.67 Pauli-null=8 bound_levels=0 lambda_deepest=0
+Nf=2 C2=3.75 hwT3=1.5 copies=40 maxW=7.00 max(avgW)=3.58 Pauli-null=16 bound_levels=0 lambda_deepest=0
+Nf=2 C2=8.75 hwT3=2.5 copies=16 maxW=1.00 max(avgW)=1.00 Pauli-null=10 bound_levels=0 lambda_deepest=0
+Nf=3 C2=-0.0 hwT3=-0.0 copies=8 maxW=9.00 max(avgW)=3.67 Pauli-null=0 bound_levels=6 lambda_deepest=-0.001471
+Nf=3 C2=3.0 hwT3=0.5 copies=40 maxW=9.00 max(avgW)=4.33 Pauli-null=8 bound_levels=10 lambda_deepest=-0.01475
+Nf=3 C2=6.0 hwT3=-0.0 copies=8 maxW=1.00 max(avgW)=1.00 Pauli-null=2 bound_levels=0 lambda_deepest=0
+Nf=3 C2=6.0 hwT3=1.5 copies=40 maxW=9.00 max(avgW)=4.24 Pauli-null=16 bound_levels=4 lambda_deepest=-0.01134
+Nf=3 C2=8.0 hwT3=1.0 copies=24 maxW=1.00 max(avgW)=1.00 Pauli-null=6 bound_levels=0 lambda_deepest=0
+Nf=3 C2=12.0 hwT3=2.0 copies=16 maxW=1.00 max(avgW)=1.00 Pauli-null=10 bound_levels=0 lambda_deepest=0

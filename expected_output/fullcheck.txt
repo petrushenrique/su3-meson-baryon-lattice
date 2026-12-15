@@ -1,0 +1,3 @@
+-0.0 -0.0 full lattice 6 even 6
+3.0 0.5 full lattice 10 even 10
+6.0 1.5 full lattice 4 even 4

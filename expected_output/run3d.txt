@@ -1,0 +1,9 @@
+C2=-0.0 T3=-0.0 ann x1.00: bound=6  exch-only=0
+C2=-0.0 T3=-0.0 ann x0.67: bound=0  exch-only=0
+  no contact: 0  contact Q=1: 6
+C2=3.0 T3=0.5 ann x1.00: bound=10  exch-only=6
+C2=3.0 T3=0.5 ann x0.67: bound=0  exch-only=0
+  no contact: 6  contact Q=1: 10
+C2=6.0 T3=1.5 ann x1.00: bound=4  exch-only=0
+C2=6.0 T3=1.5 ann x0.67: bound=0  exch-only=0
+  no contact: 0  contact Q=1: 4

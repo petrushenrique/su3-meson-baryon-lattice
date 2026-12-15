@@ -1,0 +1,8 @@
+dim 2016 W1 sym? (in unnormalized basis need not be)
+1: dim=8  W1 eigen(mult)={9: 2, 1: 6} sum=8  Pauli-null=0
+8: dim=320  W1 eigen(mult)={9: 48, 6: 16, 1: 192, 0: 16, -3: 48} sum=320  Pauli-null=64
+10+10bar: dim=480  W1 eigen(mult)={9: 20, 6: 40, 1: 240, 0: 40, -3: 140} sum=480  Pauli-null=180
+27: dim=648  W1 eigen(mult)={1: 486, -3: 162} sum=648  Pauli-null=162
+35: dim=560  W1 eigen(mult)={1: 210, -3: 350} sum=560  Pauli-null=350
+W2 {9: 70, 7: 0, 6: 56, 4: 0, 1: 1134, 0: 56, -3: 700}
+W3 {9: 70, 7: 0, 6: 56, 4: 0, 1: 1134, 0: 56, -3: 700}

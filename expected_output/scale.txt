@@ -1,0 +1,9 @@
+Nf=2 C2=0.75 hwT3=0.5 n=32 scale=1.071
+Nf=2 C2=3.75 hwT3=1.5 n=40 scale=1.093
+Nf=2 C2=8.75 hwT3=2.5 n=16 scale=4.810
+Nf=3 C2=-0 hwT3=-0 n=8 scale=0.959
+Nf=3 C2=3 hwT3=0.5 n=40 scale=0.869
+Nf=3 C2=6 hwT3=-0 n=8 scale=4.810
+Nf=3 C2=6 hwT3=1.5 n=40 scale=0.885
+Nf=3 C2=8 hwT3=1 n=24 scale=4.810
+Nf=3 C2=12 hwT3=2 n=16 scale=4.810
